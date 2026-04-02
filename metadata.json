@@ -1,0 +1,7 @@
+{
+  "name": "VisionLab AI: Face Detection Suite",
+  "description": "A high-performance real-time face detection and analysis application powered by Gemini and OpenCV-like browser logic. Features real-time tracking, emotion analysis, and AI-generated metadata.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
